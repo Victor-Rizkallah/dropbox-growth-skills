@@ -1,0 +1,521 @@
+respondent_id,answer,practice_type,plan,bookings_30d,main_benefit,who_for,alternative,why_text
+r0001,Not disappointed,salon,paid,13,saves_admin_time,,,
+r0002,Somewhat disappointed,salon,paid,30,payments,,,
+r0003,Not disappointed,salon,free,60,saves_admin_time,,,
+r0004,Somewhat disappointed,salon,paid,12,online_booking,,,
+r0005,Somewhat disappointed,counselling,free,42,saves_admin_time,,,
+r0006,Somewhat disappointed,dental,paid,58,payments,,,
+r0007,Somewhat disappointed,counselling,free,30,saves_admin_time,,,
+r0008,Somewhat disappointed,salon,paid,26,saves_admin_time,,,
+r0009,Not disappointed,dental,paid,0,online_booking,,,
+r0010,Very disappointed,physio,paid,43,saves_admin_time,solo_physio,competitor_app,Saves me about an hour of admin a day.
+r0011,Very disappointed,physio,paid,74,fewer_no_shows,solo_physio,paper_diary,Clients actually turn up now. That alone pays for it.
+r0012,Not disappointed,dental,paid,19,,,,I could use a spreadsheet instead.
+r0013,Somewhat disappointed,salon,free,19,online_booking,,,
+r0014,Not disappointed,counselling,paid,18,client_records,,,Useful but not essential.
+r0015,Very disappointed,salon,paid,16,online_booking,small_clinic,competitor_app,Clients book at 11pm without calling me.
+r0016,Not disappointed,counselling,paid,14,payments,,,It is fine.
+r0017,Somewhat disappointed,dental,paid,0,online_booking,,,
+r0018,Very disappointed,physio,paid,54,fewer_no_shows,small_clinic,paper_diary,
+r0019,Somewhat disappointed,counselling,paid,45,online_booking,,,
+r0020,Very disappointed,counselling,paid,45,payments,front_desk,paper_diary,Deposits at booking mean fewer cancellations.
+r0021,Not disappointed,dental,paid,51,saves_admin_time,,,
+r0022,Somewhat disappointed,dental,free,39,,,,
+r0023,Very disappointed,dental,paid,49,online_booking,solo_practitioner,competitor_app,I stopped answering the phone between sessions.
+r0024,Not disappointed,counselling,paid,46,payments,,,Useful but not essential.
+r0025,Not disappointed,counselling,free,37,saves_admin_time,,,Useful but not essential.
+r0026,Somewhat disappointed,dental,free,25,online_booking,,,
+r0027,N/A - I no longer use Pinmoor,salon,paid,0,,,,
+r0028,Somewhat disappointed,physio,paid,8,,,,It is fine.
+r0029,Very disappointed,physio,paid,30,fewer_no_shows,small_clinic,paper_diary,Missed appointments used to cost me a day a week.
+r0030,Somewhat disappointed,salon,free,31,saves_admin_time,,,Useful but not essential.
+r0031,Very disappointed,dental,free,20,online_booking,small_clinic,spreadsheet,New clients find a slot and book themselves.
+r0032,Not disappointed,counselling,free,47,online_booking,,,
+r0033,Somewhat disappointed,counselling,free,44,online_booking,,,It is fine.
+r0034,Not disappointed,dental,free,1,payments,,,
+r0035,Not disappointed,physio,paid,8,saves_admin_time,,,
+r0036,Somewhat disappointed,dental,free,33,fewer_no_shows,,,
+r0037,Somewhat disappointed,counselling,free,57,,,,
+r0038,Not disappointed,physio,paid,56,online_booking,,,
+r0039,Very disappointed,physio,paid,73,fewer_no_shows,solo_physio,nothing,Automatic reminders mean I stop chasing people by phone.
+r0040,Somewhat disappointed,counselling,free,11,saves_admin_time,,,
+r0041,Somewhat disappointed,dental,paid,59,online_booking,,,I could use a spreadsheet instead.
+r0042,Somewhat disappointed,counselling,paid,46,saves_admin_time,,,
+r0043,Somewhat disappointed,physio,paid,12,online_booking,,,Useful but not essential.
+r0044,Somewhat disappointed,counselling,paid,8,online_booking,,,
+r0045,Somewhat disappointed,counselling,paid,53,payments,,,I could use a spreadsheet instead.
+r0046,Not disappointed,dental,free,7,online_booking,,,It is fine.
+r0047,Somewhat disappointed,dental,paid,6,saves_admin_time,,,
+r0048,Very disappointed,counselling,paid,1,saves_admin_time,small_clinic,competitor_app,Saves me about an hour of admin a day.
+r0049,Somewhat disappointed,physio,free,4,payments,,,
+r0050,Somewhat disappointed,dental,paid,21,,,,
+r0051,Very disappointed,salon,paid,46,online_booking,small_clinic,paper_diary,I stopped answering the phone between sessions.
+r0052,Very disappointed,salon,free,17,saves_admin_time,solo_practitioner,spreadsheet,My receptionist can do other work now.
+r0053,Somewhat disappointed,salon,free,22,client_records,,,
+r0054,Very disappointed,physio,paid,26,fewer_no_shows,solo_physio,paper_diary,
+r0055,Somewhat disappointed,dental,free,39,online_booking,,,
+r0056,Not disappointed,physio,paid,7,client_records,,,
+r0057,Somewhat disappointed,physio,free,2,client_records,,,
+r0058,Not disappointed,dental,free,31,saves_admin_time,,,
+r0059,Not disappointed,salon,free,17,,,,
+r0060,Not disappointed,counselling,paid,3,payments,,,
+r0061,Somewhat disappointed,dental,paid,17,payments,,,It is fine.
+r0062,Very disappointed,physio,paid,31,fewer_no_shows,solo_physio,nothing,Automatic reminders mean I stop chasing people by phone.
+r0063,Not disappointed,counselling,paid,52,payments,,,
+r0064,Not disappointed,dental,free,54,online_booking,,,It is fine.
+r0065,Not disappointed,salon,paid,2,client_records,,,
+r0066,Not disappointed,physio,free,34,payments,,,
+r0067,Somewhat disappointed,salon,paid,35,saves_admin_time,,,
+r0068,N/A - I no longer use Pinmoor,physio,paid,0,,,,
+r0069,Somewhat disappointed,salon,paid,15,saves_admin_time,,,Useful but not essential.
+r0070,Very disappointed,salon,free,18,online_booking,small_clinic,paper_diary,Clients book at 11pm without calling me.
+r0071,Somewhat disappointed,dental,paid,49,payments,,,
+r0072,Very disappointed,physio,free,43,saves_admin_time,small_clinic,competitor_app,Saves me about an hour of admin a day.
+r0073,Not disappointed,dental,paid,17,online_booking,,,
+r0074,Somewhat disappointed,physio,free,25,online_booking,,,
+r0075,Very disappointed,physio,free,55,fewer_no_shows,solo_physio,paper_diary,
+r0076,N/A - I no longer use Pinmoor,dental,paid,0,,,,
+r0077,Very disappointed,physio,paid,63,online_booking,solo_physio,competitor_app,Clients book at 11pm without calling me.
+r0078,Very disappointed,dental,free,26,online_booking,small_clinic,competitor_app,Clients book at 11pm without calling me.
+r0079,Very disappointed,salon,paid,31,switching_cost,front_desk,paper_diary,
+r0080,Somewhat disappointed,physio,paid,37,client_records,,,
+r0081,Somewhat disappointed,salon,paid,49,,,,
+r0082,Somewhat disappointed,physio,paid,22,online_booking,,,
+r0083,Not disappointed,counselling,paid,28,online_booking,,,
+r0084,Very disappointed,counselling,free,33,payments,small_clinic,competitor_app,Deposits at booking mean fewer cancellations.
+r0085,Very disappointed,salon,paid,22,payments,front_desk,paper_diary,Deposits at booking mean fewer cancellations.
+r0086,Not disappointed,salon,free,39,payments,,,It is fine.
+r0087,Very disappointed,dental,paid,8,payments,solo_practitioner,competitor_app,
+r0088,Very disappointed,physio,free,59,fewer_no_shows,solo_physio,paper_diary,
+r0089,Very disappointed,dental,paid,12,saves_admin_time,small_clinic,competitor_app,My receptionist can do other work now.
+r0090,Somewhat disappointed,counselling,paid,59,payments,,,
+r0091,Not disappointed,dental,paid,31,,,,
+r0092,Somewhat disappointed,counselling,paid,27,payments,,,Useful but not essential.
+r0093,Very disappointed,dental,paid,3,online_booking,front_desk,paper_diary,New clients find a slot and book themselves.
+r0094,Somewhat disappointed,counselling,paid,44,payments,,,It is fine.
+r0095,Very disappointed,physio,paid,77,online_booking,solo_physio,paper_diary,Clients book at 11pm without calling me.
+r0096,Not disappointed,salon,free,5,,,,
+r0097,,counselling,paid,22,,,,
+r0098,Very disappointed,counselling,paid,26,payments,front_desk,competitor_app,
+r0099,Not disappointed,counselling,paid,34,saves_admin_time,,,Useful but not essential.
+r0100,Very disappointed,physio,paid,43,fewer_no_shows,small_clinic,competitor_app,The text reminders cut our no-shows in half.
+r0101,Very disappointed,dental,free,29,saves_admin_time,small_clinic,competitor_app,
+r0102,Very disappointed,salon,paid,19,online_booking,small_clinic,paper_diary,I stopped answering the phone between sessions.
+r0103,Very disappointed,physio,free,67,fewer_no_shows,solo_physio,spreadsheet,
+r0104,Very disappointed,physio,free,42,fewer_no_shows,small_clinic,spreadsheet,
+r0105,Very disappointed,physio,paid,3,fewer_no_shows,small_clinic,spreadsheet,Clients actually turn up now. That alone pays for it.
+r0106,Not disappointed,salon,free,28,client_records,,,Useful but not essential.
+r0107,Somewhat disappointed,salon,free,45,payments,,,
+r0108,Very disappointed,dental,paid,29,online_booking,small_clinic,paper_diary,
+r0109,Not disappointed,salon,paid,1,fewer_no_shows,,,
+r0110,Very disappointed,salon,free,48,payments,front_desk,competitor_app,Deposits at booking mean fewer cancellations.
+r0111,Somewhat disappointed,dental,paid,23,,,,
+r0112,Not disappointed,dental,paid,9,online_booking,,,I could use a spreadsheet instead.
+r0113,Somewhat disappointed,physio,paid,3,,,,
+r0114,Somewhat disappointed,salon,paid,0,online_booking,,,
+r0115,Somewhat disappointed,salon,free,49,fewer_no_shows,,,
+r0116,Very disappointed,dental,paid,35,online_booking,front_desk,paper_diary,Clients book at 11pm without calling me.
+r0117,Somewhat disappointed,physio,free,30,client_records,,,I could use a spreadsheet instead.
+r0118,Not disappointed,counselling,free,17,client_records,,,
+r0119,Somewhat disappointed,dental,free,17,online_booking,,,
+r0120,Somewhat disappointed,physio,paid,0,online_booking,,,
+r0121,Very disappointed,dental,paid,24,online_booking,front_desk,competitor_app,
+r0122,Not disappointed,counselling,paid,2,saves_admin_time,,,
+r0123,Very disappointed,physio,paid,65,fewer_no_shows,solo_physio,paper_diary,The text reminders cut our no-shows in half.
+r0124,Not disappointed,salon,paid,55,online_booking,,,
+r0125,Somewhat disappointed,salon,free,43,online_booking,,,It is fine.
+r0126,Very disappointed,physio,paid,70,online_booking,small_clinic,paper_diary,New clients find a slot and book themselves.
+r0127,N/A - I no longer use Pinmoor,counselling,free,0,,,,
+r0128,Somewhat disappointed,counselling,free,47,payments,,,I could use a spreadsheet instead.
+r0129,Very disappointed,counselling,free,18,online_booking,solo_practitioner,competitor_app,I stopped answering the phone between sessions.
+r0130,Not disappointed,salon,paid,32,,,,
+r0131,Very disappointed,physio,free,76,fewer_no_shows,small_clinic,paper_diary,Automatic reminders mean I stop chasing people by phone.
+r0132,Somewhat disappointed,salon,paid,6,client_records,,,It is fine.
+r0133,Not disappointed,physio,free,2,saves_admin_time,,,
+r0134,Not disappointed,salon,free,0,client_records,,,
+r0135,Not disappointed,counselling,free,15,saves_admin_time,,,
+r0136,Somewhat disappointed,dental,free,5,saves_admin_time,,,
+r0137,Very disappointed,physio,free,78,online_booking,small_clinic,spreadsheet,I stopped answering the phone between sessions.
+r0138,Not disappointed,counselling,free,58,online_booking,,,
+r0139,Not disappointed,physio,paid,24,,,,
+r0140,Somewhat disappointed,salon,free,0,payments,,,I could use a spreadsheet instead.
+r0141,Somewhat disappointed,physio,free,25,client_records,,,
+r0142,Not disappointed,physio,free,9,,,,
+r0143,Very disappointed,salon,paid,24,online_booking,small_clinic,competitor_app,Clients book at 11pm without calling me.
+r0144,Very disappointed,salon,free,23,switching_cost,front_desk,competitor_app,
+r0145,Very disappointed,dental,paid,13,payments,solo_practitioner,competitor_app,Deposits at booking mean fewer cancellations.
+r0146,Somewhat disappointed,salon,paid,58,online_booking,,,
+r0147,Very disappointed,dental,free,26,online_booking,front_desk,competitor_app,New clients find a slot and book themselves.
+r0148,Very disappointed,dental,paid,38,saves_admin_time,small_clinic,competitor_app,Saves me about an hour of admin a day.
+r0149,Somewhat disappointed,counselling,paid,11,,,,
+r0150,Very disappointed,salon,free,50,saves_admin_time,front_desk,paper_diary,Saves me about an hour of admin a day.
+r0151,Somewhat disappointed,counselling,paid,51,saves_admin_time,,,
+r0152,,physio,free,18,,,,
+r0153,Somewhat disappointed,salon,paid,35,saves_admin_time,,,
+r0154,Very disappointed,physio,paid,65,fewer_no_shows,solo_physio,paper_diary,Clients actually turn up now. That alone pays for it.
+r0155,Somewhat disappointed,counselling,free,60,saves_admin_time,,,
+r0156,Not disappointed,counselling,paid,6,payments,,,
+r0157,Not disappointed,dental,paid,51,payments,,,
+r0158,Somewhat disappointed,physio,paid,13,online_booking,,,I could use a spreadsheet instead.
+r0159,Somewhat disappointed,salon,paid,49,payments,,,It is fine.
+r0160,Very disappointed,salon,paid,23,switching_cost,small_clinic,competitor_app,
+r0161,Very disappointed,physio,free,42,online_booking,solo_physio,paper_diary,New clients find a slot and book themselves.
+r0162,Somewhat disappointed,dental,paid,47,saves_admin_time,,,
+r0163,Very disappointed,physio,free,53,fewer_no_shows,small_clinic,competitor_app,
+r0164,N/A - I no longer use Pinmoor,physio,free,0,,,,
+r0165,Very disappointed,salon,paid,35,switching_cost,small_clinic,paper_diary,I spent weeks setting it up and do not want to do that again.
+r0166,Very disappointed,physio,paid,34,saves_admin_time,solo_physio,competitor_app,My receptionist can do other work now.
+r0167,Somewhat disappointed,counselling,paid,10,payments,,,
+r0168,Not disappointed,salon,free,37,online_booking,,,
+r0169,Very disappointed,dental,free,19,online_booking,small_clinic,competitor_app,
+r0170,Somewhat disappointed,counselling,free,21,saves_admin_time,,,
+r0171,Very disappointed,physio,free,38,fewer_no_shows,small_clinic,competitor_app,Clients actually turn up now. That alone pays for it.
+r0172,Somewhat disappointed,salon,paid,40,saves_admin_time,,,
+r0173,Somewhat disappointed,dental,free,22,client_records,,,
+r0174,Very disappointed,physio,paid,34,fewer_no_shows,small_clinic,competitor_app,
+r0175,Not disappointed,physio,paid,10,online_booking,,,
+r0176,Somewhat disappointed,dental,paid,3,saves_admin_time,,,
+r0177,Very disappointed,physio,free,58,fewer_no_shows,solo_physio,paper_diary,The text reminders cut our no-shows in half.
+r0178,Somewhat disappointed,salon,paid,42,online_booking,,,It is fine.
+r0179,Very disappointed,counselling,paid,34,online_booking,small_clinic,paper_diary,I stopped answering the phone between sessions.
+r0180,Very disappointed,counselling,free,59,online_booking,front_desk,competitor_app,New clients find a slot and book themselves.
+r0181,Somewhat disappointed,dental,free,4,online_booking,,,
+r0182,Not disappointed,physio,paid,47,online_booking,,,I could use a spreadsheet instead.
+r0183,Not disappointed,dental,paid,41,client_records,,,
+r0184,Very disappointed,counselling,paid,32,online_booking,small_clinic,paper_diary,
+r0185,Somewhat disappointed,salon,free,23,online_booking,,,
+r0186,Somewhat disappointed,dental,paid,17,fewer_no_shows,,,
+r0187,Somewhat disappointed,salon,free,42,saves_admin_time,,,
+r0188,Not disappointed,counselling,free,40,client_records,,,
+r0189,Somewhat disappointed,physio,paid,25,fewer_no_shows,,,
+r0190,,physio,free,25,,,,
+r0191,N/A - I no longer use Pinmoor,counselling,free,0,,,,
+r0192,Somewhat disappointed,dental,free,16,,,,Useful but not essential.
+r0193,Very disappointed,physio,paid,41,fewer_no_shows,solo_physio,paper_diary,The text reminders cut our no-shows in half.
+r0194,Not disappointed,dental,free,10,,,,
+r0195,Very disappointed,salon,paid,17,online_booking,solo_practitioner,competitor_app,
+r0196,Very disappointed,counselling,free,48,online_booking,solo_practitioner,spreadsheet,I stopped answering the phone between sessions.
+r0197,Very disappointed,physio,free,65,online_booking,small_clinic,paper_diary,
+r0198,Not disappointed,counselling,free,29,client_records,,,
+r0199,Very disappointed,physio,free,23,online_booking,solo_physio,spreadsheet,
+r0200,Very disappointed,counselling,free,53,online_booking,small_clinic,spreadsheet,Clients book at 11pm without calling me.
+r0201,Not disappointed,dental,free,18,online_booking,,,
+r0202,Very disappointed,physio,paid,20,fewer_no_shows,solo_physio,spreadsheet,Clients actually turn up now. That alone pays for it.
+r0203,Very disappointed,physio,free,62,online_booking,small_clinic,paper_diary,Clients book at 11pm without calling me.
+r0204,Very disappointed,physio,paid,73,online_booking,solo_physio,paper_diary,New clients find a slot and book themselves.
+r0205,,dental,paid,5,,,,
+r0206,Not disappointed,physio,paid,20,payments,,,
+r0207,Not disappointed,counselling,paid,0,client_records,,,
+r0208,Somewhat disappointed,physio,free,51,saves_admin_time,,,
+r0209,Not disappointed,salon,paid,54,online_booking,,,
+r0210,Not disappointed,counselling,paid,12,client_records,,,
+r0211,Somewhat disappointed,salon,free,48,online_booking,,,
+r0212,Very disappointed,physio,paid,32,online_booking,small_clinic,spreadsheet,New clients find a slot and book themselves.
+r0213,Somewhat disappointed,salon,paid,39,online_booking,,,It is fine.
+r0214,Very disappointed,physio,paid,63,fewer_no_shows,solo_physio,nothing,Missed appointments used to cost me a day a week.
+r0215,Very disappointed,physio,free,21,fewer_no_shows,solo_physio,spreadsheet,Clients actually turn up now. That alone pays for it.
+r0216,Very disappointed,physio,free,29,fewer_no_shows,small_clinic,nothing,Automatic reminders mean I stop chasing people by phone.
+r0217,Not disappointed,dental,free,40,online_booking,,,
+r0218,Very disappointed,salon,free,38,online_booking,front_desk,spreadsheet,I stopped answering the phone between sessions.
+r0219,Very disappointed,physio,free,24,fewer_no_shows,small_clinic,competitor_app,The text reminders cut our no-shows in half.
+r0220,N/A - I no longer use Pinmoor,counselling,paid,0,,,,
+r0221,Not disappointed,dental,paid,6,fewer_no_shows,,,
+r0222,Somewhat disappointed,salon,free,0,online_booking,,,
+r0223,Not disappointed,salon,paid,23,online_booking,,,
+r0224,Somewhat disappointed,salon,free,8,fewer_no_shows,,,
+r0225,N/A - I no longer use Pinmoor,salon,paid,0,,,,
+r0226,Very disappointed,counselling,free,31,switching_cost,solo_practitioner,paper_diary,All my client history is in there; moving would be a nightmare.
+r0227,Not disappointed,salon,paid,56,online_booking,,,Useful but not essential.
+r0228,Somewhat disappointed,salon,free,12,online_booking,,,
+r0229,Not disappointed,physio,paid,6,saves_admin_time,,,
+r0230,,salon,free,30,,,,
+r0231,Somewhat disappointed,counselling,paid,9,fewer_no_shows,,,
+r0232,Somewhat disappointed,salon,paid,14,online_booking,,,
+r0233,Somewhat disappointed,dental,paid,60,client_records,,,
+r0234,Somewhat disappointed,counselling,free,27,online_booking,,,
+r0235,Very disappointed,dental,paid,19,online_booking,front_desk,paper_diary,New clients find a slot and book themselves.
+r0236,Somewhat disappointed,salon,paid,55,payments,,,
+r0237,Not disappointed,dental,free,24,,,,
+r0238,Very disappointed,physio,paid,33,fewer_no_shows,small_clinic,nothing,
+r0239,N/A - I no longer use Pinmoor,dental,paid,0,,,,
+r0240,Somewhat disappointed,counselling,paid,7,payments,,,
+r0241,Not disappointed,physio,free,35,saves_admin_time,,,
+r0242,Somewhat disappointed,dental,paid,23,online_booking,,,
+r0243,Not disappointed,dental,paid,9,online_booking,,,
+r0244,Not disappointed,counselling,free,37,online_booking,,,
+r0245,Not disappointed,dental,free,59,saves_admin_time,,,
+r0246,Somewhat disappointed,salon,paid,44,,,,
+r0247,Not disappointed,physio,paid,36,payments,,,
+r0248,Somewhat disappointed,counselling,free,55,saves_admin_time,,,I could use a spreadsheet instead.
+r0249,Somewhat disappointed,counselling,free,31,,,,I could use a spreadsheet instead.
+r0250,Not disappointed,physio,paid,3,saves_admin_time,,,
+r0251,Not disappointed,salon,paid,14,,,,
+r0252,N/A - I no longer use Pinmoor,salon,paid,0,,,,
+r0253,Very disappointed,salon,paid,2,switching_cost,small_clinic,competitor_app,I spent weeks setting it up and do not want to do that again.
+r0254,Not disappointed,salon,free,56,online_booking,,,
+r0255,Not disappointed,physio,paid,46,client_records,,,
+r0256,Very disappointed,counselling,paid,38,online_booking,front_desk,competitor_app,New clients find a slot and book themselves.
+r0257,Somewhat disappointed,counselling,free,24,saves_admin_time,,,Useful but not essential.
+r0258,Very disappointed,salon,paid,39,online_booking,small_clinic,paper_diary,
+r0259,N/A - I no longer use Pinmoor,salon,paid,0,,,,
+r0260,Not disappointed,salon,free,39,payments,,,Useful but not essential.
+r0261,N/A - I no longer use Pinmoor,counselling,free,0,,,,
+r0262,Very disappointed,counselling,free,39,switching_cost,solo_practitioner,spreadsheet,I spent weeks setting it up and do not want to do that again.
+r0263,Somewhat disappointed,salon,paid,27,client_records,,,
+r0264,Somewhat disappointed,dental,free,28,client_records,,,It is fine.
+r0265,Somewhat disappointed,physio,free,56,client_records,,,
+r0266,Very disappointed,dental,paid,53,switching_cost,small_clinic,competitor_app,I spent weeks setting it up and do not want to do that again.
+r0267,Not disappointed,salon,free,8,online_booking,,,
+r0268,Not disappointed,salon,paid,23,payments,,,
+r0269,Somewhat disappointed,physio,free,54,client_records,,,
+r0270,Somewhat disappointed,salon,free,57,,,,
+r0271,Somewhat disappointed,dental,paid,31,payments,,,
+r0272,N/A - I no longer use Pinmoor,dental,free,0,,,,
+r0273,Somewhat disappointed,counselling,paid,2,fewer_no_shows,,,
+r0274,Somewhat disappointed,dental,paid,47,saves_admin_time,,,
+r0275,Not disappointed,salon,free,31,online_booking,,,Useful but not essential.
+r0276,Somewhat disappointed,salon,free,56,saves_admin_time,,,
+r0277,Very disappointed,counselling,paid,15,switching_cost,small_clinic,spreadsheet,I spent weeks setting it up and do not want to do that again.
+r0278,Not disappointed,salon,paid,27,saves_admin_time,,,
+r0279,Somewhat disappointed,counselling,paid,36,fewer_no_shows,,,Useful but not essential.
+r0280,Somewhat disappointed,dental,paid,39,fewer_no_shows,,,Useful but not essential.
+r0281,Not disappointed,dental,free,21,online_booking,,,
+r0282,N/A - I no longer use Pinmoor,salon,paid,0,,,,
+r0283,Very disappointed,counselling,paid,18,online_booking,front_desk,competitor_app,I stopped answering the phone between sessions.
+r0284,Somewhat disappointed,physio,free,10,online_booking,,,
+r0285,Very disappointed,physio,free,59,fewer_no_shows,small_clinic,competitor_app,
+r0286,Very disappointed,counselling,paid,21,payments,small_clinic,spreadsheet,
+r0287,Not disappointed,salon,paid,2,saves_admin_time,,,
+r0288,N/A - I no longer use Pinmoor,physio,free,0,,,,
+r0289,Very disappointed,physio,paid,63,saves_admin_time,small_clinic,competitor_app,Saves me about an hour of admin a day.
+r0290,Somewhat disappointed,dental,paid,18,online_booking,,,
+r0291,Not disappointed,counselling,free,1,online_booking,,,Useful but not essential.
+r0292,Somewhat disappointed,physio,paid,39,saves_admin_time,,,
+r0293,Very disappointed,physio,paid,30,switching_cost,small_clinic,nothing,All my client history is in there; moving would be a nightmare.
+r0294,N/A - I no longer use Pinmoor,physio,paid,0,,,,
+r0295,Somewhat disappointed,salon,paid,25,online_booking,,,
+r0296,Not disappointed,counselling,free,22,saves_admin_time,,,
+r0297,Somewhat disappointed,salon,paid,26,,,,
+r0298,Somewhat disappointed,dental,paid,37,client_records,,,
+r0299,Somewhat disappointed,counselling,paid,53,client_records,,,
+r0300,Somewhat disappointed,salon,paid,14,payments,,,
+r0301,Very disappointed,physio,paid,46,fewer_no_shows,solo_physio,paper_diary,Clients actually turn up now. That alone pays for it.
+r0302,Not disappointed,salon,paid,21,client_records,,,Useful but not essential.
+r0303,Somewhat disappointed,dental,free,59,online_booking,,,
+r0304,Somewhat disappointed,salon,paid,38,saves_admin_time,,,Useful but not essential.
+r0305,Very disappointed,physio,paid,40,fewer_no_shows,solo_physio,paper_diary,Clients actually turn up now. That alone pays for it.
+r0306,Not disappointed,counselling,free,41,saves_admin_time,,,
+r0307,Somewhat disappointed,dental,free,35,client_records,,,
+r0308,N/A - I no longer use Pinmoor,dental,free,0,,,,
+r0309,Very disappointed,physio,paid,42,fewer_no_shows,solo_physio,nothing,Clients actually turn up now. That alone pays for it.
+r0310,Very disappointed,physio,paid,23,fewer_no_shows,solo_physio,paper_diary,Missed appointments used to cost me a day a week.
+r0311,N/A - I no longer use Pinmoor,salon,free,0,,,,
+r0312,N/A - I no longer use Pinmoor,counselling,free,0,,,,
+r0313,Not disappointed,physio,paid,39,saves_admin_time,,,It is fine.
+r0314,Somewhat disappointed,dental,free,60,saves_admin_time,,,
+r0315,Somewhat disappointed,dental,free,50,,,,
+r0316,Somewhat disappointed,salon,free,12,online_booking,,,
+r0317,Not disappointed,salon,free,3,online_booking,,,
+r0318,Very disappointed,salon,free,55,saves_admin_time,small_clinic,competitor_app,Saves me about an hour of admin a day.
+r0319,Not disappointed,salon,free,47,saves_admin_time,,,
+r0320,Not disappointed,dental,paid,51,client_records,,,
+r0321,Not disappointed,counselling,free,8,payments,,,
+r0322,Very disappointed,counselling,paid,47,switching_cost,small_clinic,paper_diary,I spent weeks setting it up and do not want to do that again.
+r0323,Very disappointed,physio,free,35,online_booking,small_clinic,paper_diary,
+r0324,Somewhat disappointed,salon,paid,56,saves_admin_time,,,
+r0325,Very disappointed,salon,free,32,online_booking,small_clinic,spreadsheet,
+r0326,Somewhat disappointed,dental,free,14,online_booking,,,
+r0327,Not disappointed,dental,paid,49,online_booking,,,
+r0328,Somewhat disappointed,salon,free,24,saves_admin_time,,,
+r0329,Somewhat disappointed,dental,free,11,online_booking,,,It is fine.
+r0330,Not disappointed,physio,free,42,online_booking,,,
+r0331,Somewhat disappointed,dental,free,26,payments,,,Useful but not essential.
+r0332,Not disappointed,salon,paid,46,saves_admin_time,,,
+r0333,Very disappointed,physio,free,72,saves_admin_time,solo_physio,nothing,
+r0334,Somewhat disappointed,salon,free,30,online_booking,,,
+r0335,Somewhat disappointed,counselling,paid,53,online_booking,,,
+r0336,Not disappointed,salon,paid,4,online_booking,,,I could use a spreadsheet instead.
+r0337,Very disappointed,physio,paid,69,online_booking,solo_physio,paper_diary,
+r0338,Not disappointed,salon,paid,25,fewer_no_shows,,,Useful but not essential.
+r0339,Somewhat disappointed,dental,paid,40,fewer_no_shows,,,
+r0340,Not disappointed,salon,free,56,,,,
+r0341,Somewhat disappointed,physio,paid,6,online_booking,,,Useful but not essential.
+r0342,Not disappointed,salon,paid,39,online_booking,,,
+r0343,Very disappointed,physio,paid,47,fewer_no_shows,small_clinic,paper_diary,Clients actually turn up now. That alone pays for it.
+r0344,Somewhat disappointed,salon,free,27,saves_admin_time,,,
+r0345,Not disappointed,salon,paid,16,online_booking,,,
+r0346,Not disappointed,dental,free,4,online_booking,,,It is fine.
+r0347,Somewhat disappointed,counselling,paid,48,client_records,,,
+r0348,Not disappointed,physio,paid,2,fewer_no_shows,,,
+r0349,Not disappointed,salon,paid,30,client_records,,,
+r0350,Very disappointed,physio,paid,37,fewer_no_shows,small_clinic,competitor_app,The text reminders cut our no-shows in half.
+r0351,Not disappointed,dental,free,16,client_records,,,
+r0352,Somewhat disappointed,dental,paid,39,saves_admin_time,,,
+r0353,Somewhat disappointed,salon,paid,22,client_records,,,
+r0354,Not disappointed,counselling,paid,3,online_booking,,,
+r0355,Not disappointed,physio,free,0,,,,
+r0356,N/A - I no longer use Pinmoor,dental,paid,0,,,,
+r0357,Very disappointed,dental,paid,25,payments,small_clinic,competitor_app,
+r0358,Somewhat disappointed,dental,paid,9,client_records,,,
+r0359,Not disappointed,physio,paid,41,online_booking,,,I could use a spreadsheet instead.
+r0360,Somewhat disappointed,physio,free,39,payments,,,
+r0361,Not disappointed,salon,free,38,saves_admin_time,,,I could use a spreadsheet instead.
+r0362,Very disappointed,counselling,paid,25,saves_admin_time,small_clinic,paper_diary,
+r0363,Somewhat disappointed,salon,paid,60,client_records,,,
+r0364,Very disappointed,counselling,paid,22,online_booking,front_desk,competitor_app,I stopped answering the phone between sessions.
+r0365,Very disappointed,counselling,paid,46,online_booking,small_clinic,competitor_app,I stopped answering the phone between sessions.
+r0366,Somewhat disappointed,salon,paid,6,payments,,,It is fine.
+r0367,Not disappointed,counselling,paid,9,payments,,,
+r0368,Not disappointed,dental,paid,26,online_booking,,,It is fine.
+r0369,Very disappointed,dental,paid,12,payments,solo_practitioner,competitor_app,Deposits at booking mean fewer cancellations.
+r0370,Very disappointed,physio,paid,49,fewer_no_shows,solo_physio,paper_diary,
+r0371,Very disappointed,physio,paid,63,fewer_no_shows,front_desk,paper_diary,Automatic reminders mean I stop chasing people by phone.
+r0372,Not disappointed,dental,free,3,saves_admin_time,,,
+r0373,Somewhat disappointed,physio,paid,52,client_records,,,
+r0374,Very disappointed,dental,paid,13,saves_admin_time,solo_practitioner,competitor_app,My receptionist can do other work now.
+r0375,Very disappointed,physio,free,45,fewer_no_shows,solo_physio,competitor_app,The text reminders cut our no-shows in half.
+r0376,Somewhat disappointed,physio,paid,15,saves_admin_time,,,
+r0377,Very disappointed,salon,paid,48,saves_admin_time,small_clinic,paper_diary,Saves me about an hour of admin a day.
+r0378,Very disappointed,physio,paid,35,fewer_no_shows,solo_physio,spreadsheet,Missed appointments used to cost me a day a week.
+r0379,Somewhat disappointed,dental,paid,15,client_records,,,Useful but not essential.
+r0380,Somewhat disappointed,counselling,free,26,online_booking,,,
+r0381,Somewhat disappointed,salon,free,12,saves_admin_time,,,I could use a spreadsheet instead.
+r0382,Somewhat disappointed,salon,free,31,fewer_no_shows,,,
+r0383,Somewhat disappointed,salon,free,40,client_records,,,It is fine.
+r0384,Very disappointed,physio,free,45,fewer_no_shows,solo_physio,competitor_app,Clients actually turn up now. That alone pays for it.
+r0385,Somewhat disappointed,salon,paid,57,saves_admin_time,,,Useful but not essential.
+r0386,Somewhat disappointed,physio,free,25,payments,,,
+r0387,Somewhat disappointed,dental,paid,24,online_booking,,,It is fine.
+r0388,Somewhat disappointed,salon,free,32,saves_admin_time,,,I could use a spreadsheet instead.
+r0389,Very disappointed,dental,free,8,saves_admin_time,front_desk,competitor_app,My receptionist can do other work now.
+r0390,Very disappointed,counselling,paid,49,online_booking,small_clinic,competitor_app,Clients book at 11pm without calling me.
+r0391,Somewhat disappointed,counselling,free,16,,,,I could use a spreadsheet instead.
+r0392,Somewhat disappointed,physio,free,43,online_booking,,,
+r0393,Somewhat disappointed,physio,free,48,saves_admin_time,,,
+r0394,Very disappointed,physio,free,35,fewer_no_shows,solo_physio,paper_diary,Missed appointments used to cost me a day a week.
+r0395,Somewhat disappointed,salon,free,32,saves_admin_time,,,It is fine.
+r0396,Not disappointed,dental,paid,2,client_records,,,It is fine.
+r0397,Somewhat disappointed,salon,free,6,online_booking,,,I could use a spreadsheet instead.
+r0398,Somewhat disappointed,physio,free,14,online_booking,,,I could use a spreadsheet instead.
+r0399,Very disappointed,counselling,paid,36,switching_cost,solo_practitioner,paper_diary,All my client history is in there; moving would be a nightmare.
+r0400,Very disappointed,counselling,free,53,saves_admin_time,solo_practitioner,paper_diary,Saves me about an hour of admin a day.
+r0401,Somewhat disappointed,counselling,paid,43,saves_admin_time,,,
+r0402,Somewhat disappointed,salon,free,55,client_records,,,Useful but not essential.
+r0403,Very disappointed,physio,paid,63,online_booking,small_clinic,spreadsheet,I stopped answering the phone between sessions.
+r0404,Somewhat disappointed,dental,free,1,,,,
+r0405,Somewhat disappointed,counselling,free,24,online_booking,,,Useful but not essential.
+r0406,Not disappointed,counselling,paid,3,client_records,,,I could use a spreadsheet instead.
+r0407,Not disappointed,salon,free,50,online_booking,,,
+r0408,Not disappointed,salon,free,15,saves_admin_time,,,Useful but not essential.
+r0409,Somewhat disappointed,counselling,paid,12,payments,,,
+r0410,Somewhat disappointed,dental,free,45,online_booking,,,
+r0411,Somewhat disappointed,salon,free,20,payments,,,
+r0412,Somewhat disappointed,salon,paid,58,online_booking,,,
+r0413,Somewhat disappointed,dental,paid,36,payments,,,
+r0414,Somewhat disappointed,physio,free,57,payments,,,I could use a spreadsheet instead.
+r0415,Not disappointed,dental,paid,36,client_records,,,It is fine.
+r0416,Not disappointed,physio,free,57,online_booking,,,
+r0417,Somewhat disappointed,physio,paid,31,online_booking,,,
+r0418,Somewhat disappointed,dental,paid,53,online_booking,,,Useful but not essential.
+r0419,Not disappointed,salon,paid,35,online_booking,,,
+r0420,Somewhat disappointed,counselling,free,32,saves_admin_time,,,
+r0421,Not disappointed,salon,paid,50,saves_admin_time,,,
+r0422,Somewhat disappointed,physio,free,59,online_booking,,,
+r0423,Very disappointed,physio,paid,28,fewer_no_shows,solo_physio,paper_diary,
+r0424,Very disappointed,dental,paid,24,online_booking,front_desk,spreadsheet,Clients book at 11pm without calling me.
+r0425,Very disappointed,physio,free,22,fewer_no_shows,solo_physio,paper_diary,The text reminders cut our no-shows in half.
+r0426,Very disappointed,dental,paid,31,saves_admin_time,small_clinic,competitor_app,
+r0427,Somewhat disappointed,physio,paid,50,online_booking,,,
+r0428,Very disappointed,salon,free,32,saves_admin_time,solo_practitioner,spreadsheet,My receptionist can do other work now.
+r0429,Very disappointed,physio,free,61,saves_admin_time,small_clinic,competitor_app,Saves me about an hour of admin a day.
+r0430,Not disappointed,dental,free,20,,,,
+r0431,Very disappointed,physio,paid,23,saves_admin_time,small_clinic,competitor_app,Saves me about an hour of admin a day.
+r0432,Somewhat disappointed,salon,free,35,fewer_no_shows,,,
+r0433,Somewhat disappointed,salon,free,30,,,,
+r0434,Not disappointed,dental,free,16,online_booking,,,
+r0435,Somewhat disappointed,salon,paid,25,online_booking,,,
+r0436,Very disappointed,physio,paid,55,fewer_no_shows,small_clinic,paper_diary,Automatic reminders mean I stop chasing people by phone.
+r0437,Not disappointed,dental,paid,49,payments,,,
+r0438,Somewhat disappointed,counselling,free,17,payments,,,
+r0439,Not disappointed,physio,free,55,client_records,,,It is fine.
+r0440,Very disappointed,dental,free,30,payments,front_desk,paper_diary,Deposits at booking mean fewer cancellations.
+r0441,Very disappointed,physio,paid,47,online_booking,solo_physio,spreadsheet,I stopped answering the phone between sessions.
+r0442,Not disappointed,physio,free,25,fewer_no_shows,,,
+r0443,Not disappointed,dental,paid,30,client_records,,,
+r0444,Not disappointed,salon,free,17,online_booking,,,Useful but not essential.
+r0445,Very disappointed,dental,free,29,saves_admin_time,small_clinic,competitor_app,
+r0446,Not disappointed,salon,free,17,fewer_no_shows,,,Useful but not essential.
+r0447,Very disappointed,dental,free,20,online_booking,solo_practitioner,competitor_app,Clients book at 11pm without calling me.
+r0448,Not disappointed,counselling,paid,56,,,,
+r0449,Not disappointed,dental,paid,34,payments,,,
+r0450,Somewhat disappointed,physio,free,19,saves_admin_time,,,
+r0451,Very disappointed,counselling,free,20,payments,solo_practitioner,paper_diary,
+r0452,Somewhat disappointed,counselling,free,2,fewer_no_shows,,,
+r0453,Not disappointed,salon,free,33,online_booking,,,
+r0454,Somewhat disappointed,dental,free,23,online_booking,,,Useful but not essential.
+r0455,Somewhat disappointed,dental,paid,45,fewer_no_shows,,,
+r0456,N/A - I no longer use Pinmoor,dental,free,0,,,,
+r0457,Very disappointed,physio,free,51,fewer_no_shows,solo_physio,spreadsheet,
+r0458,Somewhat disappointed,dental,free,28,fewer_no_shows,,,
+r0459,Somewhat disappointed,physio,paid,15,,,,
+r0460,Very disappointed,salon,paid,30,online_booking,small_clinic,competitor_app,Clients book at 11pm without calling me.
+r0461,Very disappointed,physio,paid,76,fewer_no_shows,solo_physio,spreadsheet,The text reminders cut our no-shows in half.
+r0462,Not disappointed,dental,paid,40,payments,,,
+r0463,Not disappointed,counselling,paid,53,client_records,,,
+r0464,Somewhat disappointed,dental,paid,46,online_booking,,,
+r0465,Very disappointed,physio,free,29,fewer_no_shows,small_clinic,paper_diary,Automatic reminders mean I stop chasing people by phone.
+r0466,Not disappointed,physio,free,18,client_records,,,
+r0467,Very disappointed,physio,paid,52,fewer_no_shows,solo_physio,competitor_app,The text reminders cut our no-shows in half.
+r0468,Somewhat disappointed,physio,free,52,saves_admin_time,,,
+r0469,N/A - I no longer use Pinmoor,physio,paid,0,,,,
+r0470,Very disappointed,physio,free,67,fewer_no_shows,small_clinic,paper_diary,The text reminders cut our no-shows in half.
+r0471,Not disappointed,dental,free,10,online_booking,,,
+r0472,Very disappointed,counselling,paid,11,switching_cost,small_clinic,competitor_app,
+r0473,Somewhat disappointed,dental,paid,14,fewer_no_shows,,,
+r0474,Not disappointed,counselling,free,12,client_records,,,It is fine.
+r0475,Very disappointed,counselling,free,46,payments,front_desk,competitor_app,
+r0476,Somewhat disappointed,dental,free,7,payments,,,
+r0477,Not disappointed,physio,free,51,online_booking,,,
+r0478,Very disappointed,physio,paid,71,fewer_no_shows,small_clinic,spreadsheet,Missed appointments used to cost me a day a week.
+r0479,Very disappointed,dental,paid,22,switching_cost,small_clinic,competitor_app,All my client history is in there; moving would be a nightmare.
+r0480,Not disappointed,salon,free,32,fewer_no_shows,,,
+r0481,Somewhat disappointed,salon,paid,52,online_booking,,,
+r0482,Not disappointed,physio,paid,3,saves_admin_time,,,I could use a spreadsheet instead.
+r0483,Not disappointed,dental,free,59,client_records,,,Useful but not essential.
+r0484,N/A - I no longer use Pinmoor,physio,free,0,,,,
+r0485,Very disappointed,dental,free,42,payments,front_desk,competitor_app,Deposits at booking mean fewer cancellations.
+r0486,N/A - I no longer use Pinmoor,physio,paid,0,,,,
+r0487,Somewhat disappointed,physio,free,47,,,,
+r0488,Somewhat disappointed,physio,paid,22,online_booking,,,It is fine.
+r0489,Somewhat disappointed,dental,free,35,,,,
+r0490,Very disappointed,counselling,free,32,saves_admin_time,small_clinic,competitor_app,Saves me about an hour of admin a day.
+r0491,Somewhat disappointed,counselling,paid,0,online_booking,,,
+r0492,Not disappointed,counselling,paid,24,online_booking,,,
+r0493,Very disappointed,physio,paid,26,saves_admin_time,solo_physio,paper_diary,Saves me about an hour of admin a day.
+r0494,Not disappointed,dental,paid,21,online_booking,,,I could use a spreadsheet instead.
+r0495,Not disappointed,dental,paid,48,saves_admin_time,,,
+r0496,Not disappointed,dental,paid,57,saves_admin_time,,,It is fine.
+r0497,Somewhat disappointed,salon,free,30,,,,I could use a spreadsheet instead.
+r0498,Very disappointed,counselling,paid,24,switching_cost,small_clinic,paper_diary,I spent weeks setting it up and do not want to do that again.
+r0499,Very disappointed,physio,free,59,fewer_no_shows,solo_physio,nothing,Clients actually turn up now. That alone pays for it.
+r0500,Very disappointed,physio,paid,70,fewer_no_shows,solo_physio,spreadsheet,Clients actually turn up now. That alone pays for it.
+r0501,Somewhat disappointed,counselling,paid,11,client_records,,,
+r0502,Somewhat disappointed,dental,free,45,online_booking,,,
+r0503,Somewhat disappointed,counselling,paid,19,payments,,,
+r0504,N/A - I no longer use Pinmoor,counselling,free,0,,,,
+r0505,Not disappointed,physio,free,25,client_records,,,
+r0506,Very disappointed,physio,paid,40,saves_admin_time,small_clinic,competitor_app,My receptionist can do other work now.
+r0507,Somewhat disappointed,dental,paid,60,client_records,,,I could use a spreadsheet instead.
+r0508,Not disappointed,salon,free,59,payments,,,It is fine.
+r0509,Very disappointed,physio,paid,22,saves_admin_time,solo_physio,spreadsheet,My receptionist can do other work now.
+r0510,Very disappointed,salon,free,43,online_booking,front_desk,spreadsheet,I stopped answering the phone between sessions.
+r0511,Somewhat disappointed,physio,paid,53,,,,Useful but not essential.
+r0512,Very disappointed,salon,free,19,online_booking,solo_practitioner,competitor_app,
+r0513,Somewhat disappointed,salon,free,35,client_records,,,Useful but not essential.
+r0514,Somewhat disappointed,counselling,paid,41,online_booking,,,
+r0515,Not disappointed,counselling,free,12,online_booking,,,
+r0516,Very disappointed,physio,paid,64,fewer_no_shows,solo_physio,nothing,The text reminders cut our no-shows in half.
+r0517,Very disappointed,salon,paid,60,switching_cost,small_clinic,spreadsheet,All my client history is in there; moving would be a nightmare.
+r0518,Somewhat disappointed,physio,paid,27,,,,
+r0519,Not disappointed,salon,paid,28,saves_admin_time,,,
+r0520,Somewhat disappointed,dental,free,24,payments,,,I could use a spreadsheet instead.

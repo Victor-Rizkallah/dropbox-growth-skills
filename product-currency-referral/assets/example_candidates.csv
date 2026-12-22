@@ -1,0 +1,7 @@
+candidate,unit,reward_kind,free_allowance,paid_allowance,paid_price,reward_referrer,reward_invitee,cap_referrals,unit_cost,utilisation,utilisation_basis,cash_out,fake_cost,unit_value
+Minutes small,minutes/month,recurring,120,1200,12,10,10,24,0.002,45%,1840,no,5,0.01
+Minutes on first recording,minutes/month,recurring,120,1200,12,30,30,6,0.002,45%,1840,no,10,0.01
+Minutes on sign-up,minutes/month,recurring,120,1200,12,60,60,4,0.002,45%,,no,2,0.01
+Summary credits,credits,one-off,20,500,12,50,50,none,0.005,0.7,600,no,5,0.024
+Extra seats,seats,recurring,2,10,12,1,1,8,0.5,0.9,310,no,5,
+Giftable minutes,minutes,one-off,120,1200,12,60,60,10,0.002,0.8,410,yes,5,0.01

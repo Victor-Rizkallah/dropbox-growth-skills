@@ -1,0 +1,16 @@
+raw_source,category
+ref_code,referral_code
+ref_*,referral_code
+invite_link,referral_code
+shared_board,in_product_share
+share_link,in_product_share
+google_ads,paid
+linkedin_ads,paid
+launchweek,press_or_launch_code
+newsletter_feature,press_or_launch_code
+google,organic_search
+bing,organic_search
+chatgpt.com,organic_search
+partner_marketplace,partner
+direct,direct_or_unknown
+(none),direct_or_unknown
